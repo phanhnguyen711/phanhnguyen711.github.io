@@ -1,2 +1,2 @@
-# guassian-lab.github.io
+# Guassian Lab
 Interaktives 3DGS Praktikum
